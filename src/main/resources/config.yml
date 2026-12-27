@@ -1,0 +1,18 @@
+config-version: 1
+pack:
+  # Address players use to reach this server, e.g. play.example.com. Opens a small web server on 'port'.
+  public-host: ''
+  port: 8765
+  # Or host realsound-pack.zip yourself and give its direct link here.
+  external-url: ''
+  required: false
+audio:
+  range: 40
+limits:
+  systems-per-player: 3
+  equipment-per-system: 64
+music:
+  max-file-mb: 10
+  youtube-api-key: ''
+  spotify-client-id: ''
+  spotify-client-secret: ''

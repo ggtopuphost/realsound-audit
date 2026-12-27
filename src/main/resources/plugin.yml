@@ -1,0 +1,16 @@
+name: REALSOUND-Ultimate
+version: 1.0.1-dev
+main: com.realsound.ultimate.RealSoundPlugin
+api-version: '26.1'
+commands:
+  realsound:
+    description: REALSOUND sound systems
+    aliases: [rs]
+permissions:
+  realsound.user: {default: true}
+  realsound.admin: {default: op}
+  realsound.owner: {default: op}
+  realsound.dj: {default: true}
+  realsound.technician: {default: true}
+  realsound.lighting: {default: true}
+  realsound.music: {default: true}
